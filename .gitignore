@@ -1,0 +1,11 @@
+.DS_Store
+.env
+.env.*
+node_modules/
+dist/
+.idea/
+.claude/settings.local.json
+.local/
+private/
+data/
+*.log
